@@ -4,6 +4,8 @@ title: Publications
 permalink: /papers/
 ---
 
+## Published
+
 <div style="margin-bottom: 40px; clear: both; overflow: hidden;">
   
   <img src="{{ site.baseurl }}/images/victr_pull.jpg" alt="VICTR overview figure" style="width: 250px; height: 250px; object-fit: cover; object-position: top center; border-radius: 8px; float: left; margin-right: 20px; margin-bottom: 10px; border: 1px solid #eaeaea;" />
@@ -13,7 +15,9 @@ permalink: /papers/
   </h3>
   
   <p style="color: #586069; margin-top: -5px;">
-    Luca Macesanu<sup>&ast;</sup>, Tianluo Zhang<sup>&ast;</sup>, Aditya Patil, <strong>Archit Sharma</strong>, Kevin Angers, Christopher M. Clark, Chen Feng, and Juexiao Zhang
+    Luca Macesanu<sup>&ast;</sup>, Tianluo Zhang<sup>&ast;</sup>, Aditya Patil, <strong>Archit Sharma</strong>, Kevin Angers, Christopher M. Clark, Chen Feng, and Juexiao Zhang<br>
+    <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2027, under review<br>
+    <em>CoRL Workshop on Continually Self-Improving Robots</em>, 2026
   </p>
   
 </div>
@@ -29,6 +33,21 @@ permalink: /papers/
   <p style="color: #586069; margin-top: -5px;">
     <strong>Archit Sharma</strong> and Pravin M. Singru<br>
     <em>Proceedings of the 30th International Congress on Sound and Vibration (ICSV30)</em>, Amsterdam, The Netherlands, 2024
+  </p>
+  
+</div>
+
+## Under Works
+
+<div style="margin-bottom: 40px; clear: both; overflow: hidden;">
+  
+  <h3 style="margin-top: 0;">
+    World-Model Search at Critical Moments Toward Real-World RL
+  </h3>
+  
+  <p style="color: #586069; margin-top: -5px;">
+    Kevin Angers, <strong>Archit Sharma</strong>, R. Khorrambakht, Luca Macesanu, Aditya Patil, J. Amigo, Christopher M. Clark, and L. Righetti<br>
+    <em>Robotics: Science and Systems (RSS)</em>, 2027, abstract submitted
   </p>
   
 </div>
