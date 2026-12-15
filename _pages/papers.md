@@ -41,6 +41,8 @@ permalink: /papers/
 
 <div style="margin-bottom: 40px; clear: both; overflow: hidden;">
   
+  <img src="{{ site.baseurl }}/images/ultra_wm_pull.png" alt="World-model search at critical moments overview figure" style="width: 250px; height: 250px; object-fit: cover; object-position: top center; border-radius: 8px; float: left; margin-right: 20px; margin-bottom: 10px; border: 1px solid #eaeaea;" />
+  
   <h3 style="margin-top: 0;">
     World-Model Search at Critical Moments Toward Real-World RL
   </h3>
@@ -53,6 +55,8 @@ permalink: /papers/
 </div>
 
 <div style="margin-bottom: 40px; clear: both; overflow: hidden;">
+  
+  <img src="{{ site.baseurl }}/images/pi_atlas_pull.jpg" alt="Spatial grounding overview figure" style="width: 250px; height: 250px; object-fit: cover; object-position: top center; border-radius: 8px; float: left; margin-right: 20px; margin-bottom: 10px; border: 1px solid #eaeaea;" />
   
   <h3 style="margin-top: 0;">
     Spatial Grounding Enables Generalization in Long Horizon Mobile Manipulation
