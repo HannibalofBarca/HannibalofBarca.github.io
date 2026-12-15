@@ -51,3 +51,16 @@ permalink: /papers/
   </p>
   
 </div>
+
+<div style="margin-bottom: 40px; clear: both; overflow: hidden;">
+  
+  <h3 style="margin-top: 0;">
+    Spatial Grounding Enables Generalization in Long Horizon Mobile Manipulation
+  </h3>
+  
+  <p style="color: #586069; margin-top: -5px;">
+    Luca Macesanu, Aditya Patil, <strong>Archit Sharma</strong>, M. K. Imam, I. Cholakov, Kevin Angers, G. Perez-Haiek, Christopher M. Clark, Chen Feng, and Juexiao Zhang<br>
+    <em>Robotics: Science and Systems (RSS)</em>, 2027, abstract submitted
+  </p>
+  
+</div>
